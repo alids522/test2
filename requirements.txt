@@ -1,0 +1,7 @@
+ultralytics==8.0.120
+opencv-python==4.7.0.72
+mss==7.0.7
+numpy==1.26.1
+pygame==2.1.4
+plyer==2.0.0
+requests==2.31.0
